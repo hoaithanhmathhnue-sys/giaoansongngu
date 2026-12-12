@@ -1,0 +1,51 @@
+{
+  "_huong_dan": "Sua file nay tren GitHub de doi thong bao, quang cao, mau giao dien. Muc latest do phat-hanh.bat tu dien.",
+  "latest": {
+    "version": "1.4",
+    "url": "https://github.com/hoaithanhmathhnue-sys/giaoansongngu/releases/download/v1.4/giaoansongngu.exe",
+    "sha256": "",
+    "size": 0,
+    "notes": "- Them cap nhat online",
+    "date": "2026-12-12"
+  },
+  "notice": {
+    "text": "",
+    "link": "",
+    "link_text": "",
+    "level": "info"
+  },
+  "promos": [
+    {
+      "badge": "logo",
+      "title": "Mọi tool AI dành cho giáo viên có tại",
+      "text": "",
+      "url": "https://giaovienai.vercel.app/"
+    },
+    {
+      "badge": "PDF",
+      "c1": "#f87171",
+      "c2": "#b91c1c",
+      "title": "Link tải tool PDF to Word:",
+      "text": "",
+      "url": "https://files.catbox.moe/6rjj6c.zip"
+    },
+    {
+      "badge": "KHTN",
+      "c1": "#60a5fa",
+      "c2": "#1d4ed8",
+      "title": "Link tải tool KHTN AI",
+      "text": "- Trình soạn giáo án, ra đề tự động, làm slide ... ngay trên Word, PPT, Excel:",
+      "url": "https://files.catbox.moe/naatea.zip"
+    },
+    {
+      "badge": "3D",
+      "c1": "#c084fc",
+      "c2": "#7e22ce",
+      "title": "Link truy cập cổng game 3D:",
+      "text": "",
+      "url": "https://fullgame3dvip.vercel.app/"
+    }
+  ],
+  "theme": {},
+  "css": ""
+}
