@@ -2,10 +2,10 @@
   "_huong_dan": "Sua file nay tren GitHub de doi thong bao, quang cao, mau giao dien. Muc latest do phat-hanh.bat tu dien.",
   "latest": {
     "version": "1.4",
-    "url": "https://github.com/hoaithanhmathhnue-sys/giaoansongngu/releases/download/v1.4/giaoansongngu.exe",
-    "sha256": "",
-    "size": 0,
-    "notes": "- Them cap nhat online",
+    "url": "https://raw.githubusercontent.com/hoaithanhmathhnue-sys/giaoansongngu/main/ban-phat-hanh/giaoansongngu-1.4.exe",
+    "sha256": "2057d4dd99e7f7634ad8c0a2ac86b2e15afec3f583696bb6f270be3fca1a516d",
+    "size": 49220836,
+    "notes": "- Thêm cập nhật online (nút Kiểm tra cập nhật)\n- Sửa biểu tượng PDF",
     "date": "2026-12-12"
   },
   "notice": {

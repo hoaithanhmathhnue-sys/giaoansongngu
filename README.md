@@ -31,7 +31,7 @@ Mở `manifest.json` trên GitHub, bấm hình bút chì, sửa xong bấm **Com
 Lưu ý: file phải đúng cú pháp JSON (dấu phẩy, ngoặc kép). Nếu sai, app giữ bản đã đọc lần trước và không bị hỏng.
 
 ## B. Phát hành bản exe mới
-Cách nhanh nhất: nhắn Claude "phát hành bản mới", Claude sẽ build và đăng giúp.
+Cách nhanh nhất: nhắn Claude "phát hành bản mới". Claude sẽ build, đưa exe vào thư mục `ban-phat-hanh/` của kho này và cập nhật `manifest.json`.
 
 Tự làm theo các bước sau:
 1. Tăng số phiên bản ở dòng `VERSION = "..."` trong `dichde\webapp.py`, ví dụ 1.4 lên 1.5.
