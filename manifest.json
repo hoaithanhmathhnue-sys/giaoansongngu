@@ -1,12 +1,12 @@
 {
   "_huong_dan": "Sua file nay tren GitHub de doi thong bao, quang cao, mau giao dien. Muc latest do phat-hanh.bat tu dien.",
   "latest": {
-    "version": "1.4",
-    "url": "https://raw.githubusercontent.com/hoaithanhmathhnue-sys/giaoansongngu/main/ban-phat-hanh/giaoansongngu-1.4.exe",
-    "sha256": "2057d4dd99e7f7634ad8c0a2ac86b2e15afec3f583696bb6f270be3fca1a516d",
-    "size": 49220836,
-    "notes": "- Thêm cập nhật online (nút Kiểm tra cập nhật)\n- Sửa biểu tượng PDF",
-    "date": "2026-12-12"
+    "version": "1.5",
+    "url": "https://github.com/hoaithanhmathhnue-sys/giaoansongngu/releases/download/v1.5/giaoansongngu.exe",
+    "sha256": "7ca93f8111440f19124c79f8cf4fa7ca7227b272dcf7d5326c2c6fe5d8a91017",
+    "size": 49694408,
+    "notes": "- Cập nhật link tải tool KHTN AI mới\n- Thêm quảng bá Cổng Game Lớp Học 3D — Đấu Trường Tri Thức\n- Thêm thông tin tác giả Trần Hoài Thanh - 0348296773 trên tiêu đề app",
+    "date": "2026-12-18"
   },
   "notice": {
     "text": "",
@@ -35,7 +35,7 @@
       "c2": "#1d4ed8",
       "title": "Link tải tool KHTN AI",
       "text": "- Trình soạn giáo án, ra đề tự động, làm slide ... ngay trên Word, PPT, Excel:",
-      "url": "https://files.catbox.moe/naatea.zip"
+      "url": "https://files.catbox.moe/k46628.zip"
     },
     {
       "badge": "3D",
@@ -44,8 +44,16 @@
       "title": "Link truy cập cổng game 3D:",
       "text": "",
       "url": "https://fullgame3dvip.vercel.app/"
+    },
+    {
+      "badge": "GAME",
+      "c1": "#fb923c",
+      "c2": "#ea580c",
+      "title": "Cổng Game Lớp Học 3D — Đấu Trường Tri Thức",
+      "text": "- Cổng game giao bài online cho học sinh qua hình thức chơi game, có tạo phòng solo, vừa học vừa chơi:",
+      "url": "https://gamelophoc3d.vercel.app/"
     }
   ],
   "theme": {},
-  "css": ""
+  "css": ".promo a:last-child:nth-child(odd){grid-column:1/-1}"
 }
